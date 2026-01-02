@@ -1,0 +1,27 @@
+{
+  "name": "cqo-js",
+  "version": "1.0.0",
+  "description": "Color-Based Quantum Ontology (CQO) Core Logic Library",
+  "main": "src/index.js",
+  "types": "src/types.d.ts",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "quantum",
+    "simulation",
+    "ontology",
+    "math",
+    "cryptography"
+  ],
+  "author": "Siddhu Chelluru <founder@cryptopix.in>",
+  "contributors": [
+    {
+      "name": "Siddhu Chelluru",
+      "email": "support@cryptopix.in",
+      "url": "https://cryptopix.in"
+    }
+  ],
+  "license": "MIT"
+}
